@@ -7,7 +7,7 @@
   authors: "F. Manco, I. Rinaldi, R. Anglani, E. Lella, G. Castellano, G. Vessio"
   title: "Unsupervised emotion pattern discovery in long-form speech via acoustic clustering and language model interpretation"
   venue: "Multimedia Tools and Applications"
-  url: https://doi.org/10.1007/s11042-026-21994-0"
+  url: "https://doi.org/10.1007/s11042-026-21994-0"
   code: "https://github.com/justivanr/unsupervised_emotion_discovery"
   dataset: "https://huggingface.co/justivanr/wav2vec2-it-emovonalmente-emotion"
 
