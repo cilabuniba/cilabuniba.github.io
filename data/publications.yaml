@@ -4,6 +4,15 @@
 
 - category: "recent"
   year: 2026
+  authors: "F. Manco, I. Rinaldi, R. Anglani, E. Lella, G. Castellano, G. Vessio"
+  title: "Unsupervised emotion pattern discovery in long-form speech via acoustic clustering and language model interpretation"
+  venue: "Multimedia Tools and Applications"
+  url: https://doi.org/10.1007/s11042-026-21994-0"
+  code: "https://github.com/justivanr/unsupervised_emotion_discovery"
+  dataset: "https://huggingface.co/justivanr/wav2vec2-it-emovonalmente-emotion"
+
+- category: "recent"
+  year: 2026
   authors: "R. Scaringi, A. Sierra-Múnera, G. Vessio, G. Castellano, R. Krestel"
   title: "KARAMEL: Knowledge-Aware Ranking for Multimodal Entity Linking in the Arts via Heterogeneous Graphs"
   venue: "Machine Learning"
@@ -26,7 +35,6 @@
   venue: "International Conference on Artificial Neural Networks (ICANN)"
   url: "https://link.springer.com/chapter/10.1007/978-3-032-38407-2_10"
   code: "https://github.com/MicheleMinervini06/g-mmeh"
-
 
 - category: "recent"
   year: 2026
@@ -143,7 +151,6 @@
   venue: "Scientific Reports"
   url: "https://doi.org/10.1038/s41598-024-56001-9"
   code: "https://github.com/montanarograziano/Multimodal-approach-for-AD"
-
 
 # ============================================================
 # Selected landmark publications
